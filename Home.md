@@ -1,1 +1,1 @@
-Welcome to the articles wiki!
+[Генерируем gRPC из proto](https://github.com/go-microservices-tg/articles/wiki/%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B8%D1%80%D1%83%D0%B5%D0%BC-gRPC-%D0%B8%D0%B7-proto)
