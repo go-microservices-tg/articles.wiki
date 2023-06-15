@@ -1,0 +1,48 @@
+
+
+## Установка софта
+
+Собственно, по традиции начнём с установки необходимого софта. О том, как это сделать, подробно написано в доке на официальном сайте https://grpc.io/docs/languages/go/quickstart/, приведём ниже краткую выжимку (все версии актуальны на момент написания текста):
+
+1. Устанавливаем компилятор `protoc` (если он был установлен ранее, просто пропускаем этот шаг, либо обновляемся):
+    ```bash
+    # Если у вас Linux
+    $ apt install -y protobuf-compiler
+
+    # Если у вас MacOS
+    $ brew install protobuf
+    ```
+    - Убеждаемся, что установилась 3-я версия компилятор:
+    ```bash
+    # Проверяем, что установилась версия 3+
+    $ protoc --version
+    ```
+    - <details><summary>Если установилась версия ниже 3-й</summary>
+
+      - скачиваем последнюю актуальную версию для своей системы отсюда https://github.com/protocolbuffers/protobuf/releases
+      - распаковываем архив, директорию с бинарником добавляем в _PATH_ (см. https://grpc.io/docs/protoc-installation/#install-pre-compiled-binaries-any-os)
+      ```bash
+      $ PB_REL="https://github.com/protocolbuffers/protobuf/releases"
+      $ curl -LO $PB_REL/download/v3.15.8/protoc-3.15.8-linux-x86_64.zip
+
+      $ unzip protoc-3.15.8-linux-x86_64.zip -d $HOME/.local
+
+      $ export PATH="$PATH:$HOME/.local/bin"
+      ```
+    </details>
+
+2. Устанавливаем плагины для генерации кода структур сообщений, клиента и сервара на языке go:
+    ```bash
+    $ go install google.golang.org/protobuf/cmd/protoc-gen-go@v1.28
+    $ go install google.golang.org/grpc/cmd/protoc-gen-go-grpc@v1.2
+    ```
+
+3. Устанавливаем дополнительные плагины, которые нам понадобятся в дальнейшем (о них напишу в отдельных статьях):
+    ```bash
+    $ go install github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-grpc-gateway@v2.15.0
+    $ go install github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-openapiv2@v2.15.0
+    $ go install github.com/planetscale/vtprotobuf/cmd/protoc-gen-go-vtproto@v0.3.0
+    ```
+
+## Создание proto описания сервиса
+
