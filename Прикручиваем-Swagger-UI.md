@@ -33,6 +33,8 @@ $ wget https://raw.githubusercontent.com/grpc-ecosystem/grpc-gateway/main/protoc
 
 Теперь структура нашего проекта выглядит так:
 ```bash
+![img](https://github.com/go-microservices-tg/articles/assets/136714020/6baca9e5-2235-4c86-b970-789cdbf0b9e4)
+
 .
 ├── api
 │   ├── auth_v1
