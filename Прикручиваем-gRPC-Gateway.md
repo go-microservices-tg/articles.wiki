@@ -220,6 +220,7 @@ func main() {
 
 Запускаем наш микросервис так же, как и в прошлый раз:
 ```bash
+$ cd $HOME/microservices.go/auth
 $ go mod tidy -v
 $ go run ./cmd/auth/main.go
 ```
