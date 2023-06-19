@@ -366,6 +366,7 @@ func main() {
 Запускаем наш микросервис и открываем в браузере _http://127.0.0.1:8088/dist/_:
 ```bash
 $ cd $HOME/microservices.go/auth
+$ go mod tidy -v
 $ go run ./cmd/auth/main.go
 ```
 
