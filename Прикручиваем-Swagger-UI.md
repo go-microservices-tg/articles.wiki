@@ -220,7 +220,7 @@ import (
 ```
 
 <details>
-<summary>Итоговое содержимое файла _main.go_</summary>
+<summary>Итоговое содержимое файла <i>main.go</i></summary>
 
 ```go
 package main
