@@ -108,6 +108,13 @@ func get(t *testing.T, mux *chi.Mux, url string) (int, string) {
 
 ```
 
+Запускаем:
+```bash
+$ cd $HOME/microservices.go/auth
+$ go mod tidy -v
+$ go test ./...
+```
+
 ## Небольшой бонус
 
 Придумал как упростить функцию `SwaggerUI` из _pkg/swagger-ui/swagger.go_:
