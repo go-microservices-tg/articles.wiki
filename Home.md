@@ -11,3 +11,6 @@
 9. [Трейсинг](https://github.com/go-microservices-tg/articles/wiki/%D0%A2%D1%80%D0%B5%D0%B9%D1%81%D0%B8%D0%BD%D0%B3)
 10. [Трейсинг ч.2](https://github.com/go-microservices-tg/articles/wiki/%D0%A2%D1%80%D0%B5%D0%B9%D1%81%D0%B8%D0%BD%D0%B3-%D1%87.2)
 11. [Логи и логгер](https://github.com/go-microservices-tg/articles/wiki/%D0%9B%D0%BE%D0%B3%D0%B8-%D0%B8-%D0%BB%D0%BE%D0%B3%D0%B3%D0%B5%D1%80)
+12. [Конфиг](https://github.com/go-microservices-tg/articles/wiki/%D0%9A%D0%BE%D0%BD%D1%84%D0%B8%D0%B3)
+
+***
